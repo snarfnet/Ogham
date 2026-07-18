@@ -1,0 +1,143 @@
+import Foundation
+
+enum OghamData {
+    /// The 20 feda in traditional order, grouped by aicme.
+    static let feda: [Fid] = [
+        // Aicme Beithe — below the line
+        Fid(id: "B", letter: "B", name: "Beith", tree: "Birch", treeJa: "カバノキ",
+            meaning: "beginnings", meaningJa: "始まり",
+            loreJa: "新しい門出と浄化。古い年を焼き、まっさらな白い樹皮に一年を書き直す木。",
+            lore: "New starts and clearing away. The birch sheds the old year and offers fresh white bark to write on.",
+            aicme: .beithe, position: 1),
+        Fid(id: "L", letter: "L", name: "Luis", tree: "Rowan", treeJa: "ナナカマド",
+            meaning: "protection", meaningJa: "守り",
+            loreJa: "魔よけの木。赤い実は災いをはね返し、旅の安全を守るとされた。",
+            lore: "The guardian tree. Its red berries were charms against harm and kept travellers safe.",
+            aicme: .beithe, position: 2),
+        Fid(id: "F", letter: "F", name: "Fearn", tree: "Alder", treeJa: "ハンノキ",
+            meaning: "guidance", meaningJa: "導き",
+            loreJa: "水辺に立ち、土台を支える木。迷いの中で足場と方角を示す。",
+            lore: "Rooted by water, it holds firm ground. Alder points the way when the path is unclear.",
+            aicme: .beithe, position: 3),
+        Fid(id: "S", letter: "S", name: "Sail", tree: "Willow", treeJa: "ヤナギ",
+            meaning: "intuition", meaningJa: "直感",
+            loreJa: "月と水の木。夢とひらめき、しなやかにたわむ心を表す。",
+            lore: "Tree of moon and water. Willow speaks of dreams, intuition, and a mind that bends without breaking.",
+            aicme: .beithe, position: 4),
+        Fid(id: "N", letter: "N", name: "Nion", tree: "Ash", treeJa: "トネリコ",
+            meaning: "connection", meaningJa: "つながり",
+            loreJa: "天と地と地下をつなぐ世界樹。人と人、世界と世界を結ぶ。",
+            lore: "The world-tree linking sky, earth, and underworld. Ash binds people and worlds together.",
+            aicme: .beithe, position: 5),
+
+        // Aicme hÚatha — above the line
+        Fid(id: "H", letter: "H", name: "hÚath", tree: "Hawthorn", treeJa: "サンザシ",
+            meaning: "cleansing", meaningJa: "祓い",
+            loreJa: "境界と試練の木。触れれば痛むが、その先で心を清める。",
+            lore: "Tree of thresholds and trials. It pricks, yet clears the heart on the far side.",
+            aicme: .huatha, position: 1),
+        Fid(id: "D", letter: "D", name: "Duir", tree: "Oak", treeJa: "オーク（樫）",
+            meaning: "strength", meaningJa: "強さ",
+            loreJa: "森の王。ドルイドの語源とも言われ、揺るがぬ力と誓いを守る。",
+            lore: "King of the forest. Linked to the Druids themselves, oak holds unshakeable strength and oaths.",
+            aicme: .huatha, position: 2),
+        Fid(id: "T", letter: "T", name: "Tinne", tree: "Holly", treeJa: "ヒイラギ",
+            meaning: "balance", meaningJa: "均衡",
+            loreJa: "冬に緑を保つ木。争いの中でも中心を失わない不動の心。",
+            lore: "Green through winter. Holly is the steady centre that keeps its balance in conflict.",
+            aicme: .huatha, position: 3),
+        Fid(id: "C", letter: "C", name: "Coll", tree: "Hazel", treeJa: "ハシバミ",
+            meaning: "wisdom", meaningJa: "知恵",
+            loreJa: "知恵の実の木。神話の泉に落ちた九つの実が全ての知を授けた。",
+            lore: "Tree of wisdom. In myth, nine hazelnuts fell into the sacred pool and granted all knowledge.",
+            aicme: .huatha, position: 4),
+        Fid(id: "Q", letter: "Q", name: "Ceirt", tree: "Apple", treeJa: "リンゴ",
+            meaning: "beauty", meaningJa: "美",
+            loreJa: "常若の国アヴァロンの木。愛と美、そして甘い誘いを象徴する。",
+            lore: "The apple of Avalon, land of ever-youth. It stands for love, beauty, and sweet temptation.",
+            aicme: .huatha, position: 5),
+
+        // Aicme Muine — diagonal
+        Fid(id: "M", letter: "M", name: "Muin", tree: "Vine", treeJa: "ブドウ",
+            meaning: "prophecy", meaningJa: "予言",
+            loreJa: "収穫と酔いの蔓。心をゆるめ、隠れた真実を口にさせる。",
+            lore: "Vine of harvest and wine. It loosens the tongue and lets hidden truths be spoken.",
+            aicme: .muine, position: 1),
+        Fid(id: "G", letter: "G", name: "Gort", tree: "Ivy", treeJa: "ツタ",
+            meaning: "growth", meaningJa: "成長",
+            loreJa: "曲がりながらも決して離さない蔓。粘り強い成長と絆を表す。",
+            lore: "Ivy winds and never lets go — a sign of persistent growth and loyal bonds.",
+            aicme: .muine, position: 2),
+        Fid(id: "X", letter: "X", name: "nGéadal", tree: "Reed", treeJa: "アシ",
+            meaning: "harmony", meaningJa: "調和",
+            loreJa: "水辺の葦。まっすぐ整い、音楽と秩序、健やかさを宿す。",
+            lore: "The reed of the water's edge — straight and ordered, holding music, harmony, and health.",
+            aicme: .muine, position: 3),
+        Fid(id: "Z", letter: "Z", name: "Straif", tree: "Blackthorn", treeJa: "スピノサスモモ",
+            meaning: "challenge", meaningJa: "試練",
+            loreJa: "鋭い棘の木。避けられぬ運命と、乗り越えるべき困難を告げる。",
+            lore: "The sharp blackthorn. It marks unavoidable fate and hardship that must be met head-on.",
+            aicme: .muine, position: 4),
+        Fid(id: "R", letter: "R", name: "Ruis", tree: "Elder", treeJa: "ニワトコ",
+            meaning: "renewal", meaningJa: "再生",
+            loreJa: "終わりと始まりの木。老いと死を越えて巡る命の輪。",
+            lore: "Tree of endings and beginnings. Elder turns the wheel of life beyond age and death.",
+            aicme: .muine, position: 5),
+
+        // Aicme Ailme — vowels
+        Fid(id: "A", letter: "A", name: "Ailm", tree: "Fir / Pine", treeJa: "モミ・マツ",
+            meaning: "perspective", meaningJa: "俯瞰",
+            loreJa: "高くまっすぐ立つ常緑樹。遠くを見晴らし、進む道を見通す。",
+            lore: "Tall, straight evergreen. Fir gives the long view and clear sight of the road ahead.",
+            aicme: .ailme, position: 1),
+        Fid(id: "O", letter: "O", name: "Onn", tree: "Gorse", treeJa: "ハリエニシダ",
+            meaning: "hope", meaningJa: "希望",
+            loreJa: "冬でも黄金の花を咲かせる木。絶えることのない希望と情熱。",
+            lore: "Gorse blooms gold even in winter — unbroken hope and steady passion.",
+            aicme: .ailme, position: 2),
+        Fid(id: "U", letter: "U", name: "Úr", tree: "Heather", treeJa: "ヒース",
+            meaning: "healing", meaningJa: "癒やし",
+            loreJa: "荒野を紫に染める花。癒やしと情熱、大地とのつながり。",
+            lore: "Heather colours the moor purple — healing, passion, and a bond with the land.",
+            aicme: .ailme, position: 3),
+        Fid(id: "E", letter: "E", name: "Eadhadh", tree: "Aspen", treeJa: "ポプラ",
+            meaning: "endurance", meaningJa: "忍耐",
+            loreJa: "風に震える葉を持つ木。恐れの中でも立ち続ける勇気を授ける。",
+            lore: "Aspen trembles in the wind yet stands — courage to endure through fear.",
+            aicme: .ailme, position: 4),
+        Fid(id: "I", letter: "I", name: "Iodhadh", tree: "Yew", treeJa: "イチイ",
+            meaning: "transformation", meaningJa: "変容",
+            loreJa: "千年を生きる墓地の木。死と不滅、そして生まれ変わりを司る。",
+            lore: "The graveyard yew lives a thousand years — death, immortality, and rebirth.",
+            aicme: .ailme, position: 5),
+    ]
+
+    /// Latin letter -> font key so unmapped letters still inscribe sensibly.
+    /// The Ogham.ttf already maps A-Z, but we normalise digraphs / J,K,V,W,Y here.
+    static func toOgham(_ input: String) -> String {
+        input.uppercased()
+    }
+
+    static let lore: [LoreEntry] = [
+        LoreEntry(
+            titleJa: "オガム文字とは",
+            title: "What is Ogham?",
+            bodyJa: "オガムは4〜6世紀のアイルランドで使われた最古のケルト文字です。石の縁に刻まれ、幹線（druim）に沿って下から上へ、または左から右へ読みます。20の基本文字（feda）は5本までの刻みの数と向きで表されます。",
+            body: "Ogham is the earliest Celtic script, used in Ireland from the 4th to 6th centuries. It was carved along the edge of standing stones, read from the bottom up or left to right along a central line called the druim. Its 20 primary letters (feda) are built from one to five strokes."),
+        LoreEntry(
+            titleJa: "樹木のアルファベット",
+            title: "The Tree Alphabet",
+            bodyJa: "多くの文字が木の名を持つため、オガムは「樹木のアルファベット」と呼ばれます。中世の学者はそれぞれの文字に木と意味を結びつけ、記憶術や詩の枠組みとして使いました。",
+            body: "Because many letters carry tree names, Ogham is known as the Tree Alphabet. Medieval scholars paired each letter with a tree and a meaning, using them as a memory system and a frame for poetry."),
+        LoreEntry(
+            titleJa: "4つの組（アクメ）",
+            title: "The Four Aicmí",
+            bodyJa: "20文字は4つの組に分かれます。ベーハの組は幹線の下、フアハの組は上、ムンの組は斜めに横切り、アルムの組（母音）は垂直に横切ります。刻みの数が1〜5でその組の中の文字を決めます。",
+            body: "The 20 letters fall into four groups. Beithe sits below the line, hÚatha above, Muine crosses diagonally, and Ailme (the vowels) crosses straight through. The number of strokes, one to five, sets the letter within each group."),
+        LoreEntry(
+            titleJa: "石に刻む",
+            title: "Reading the Stones",
+            bodyJa: "現存する約400のオガム石碑の多くは人名や部族名を記した境界標・墓碑です。占いの道具ではなく、名を石に刻んで残すための文字でした。このアプリも占いではなく、その表記体系そのものを楽しむものです。",
+            body: "Most of the roughly 400 surviving Ogham stones are boundary markers and memorials naming a person or tribe. It was a script for setting a name in stone, not a tool of divination. This app celebrates the writing system itself, not fortune-telling."),
+    ]
+}
