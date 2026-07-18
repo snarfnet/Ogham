@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"./python -c \\\"\\nimport jwt, time, requests\\nKEY_ID='D4J6A5X968'; ISSUER='2be0734f-943a-4d61-9dc9-5d9045c46fec'\\np8=open(r'C:\\\\Users\\\\Windows\\\\Downloads\\\\AuthKey_D4J6A5X968.p8').read()\\ndef...",
-  "error": "Exit code 127\n/usr/bin/bash: line 16: ./python: No such file or directory",
-  "timestamp": "2026-07-18T00:41:58.824Z",
-  "retry_count": 1
-}
