@@ -28,7 +28,7 @@ targets:
       path: Ogham/Info.plist
       properties:
         CFBundleName: Ogham
-        CFBundleDisplayName: オガム
+        CFBundleDisplayName: Ogham
         CFBundleDevelopmentRegion: ja
         CFBundleShortVersionString: "1.0"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
